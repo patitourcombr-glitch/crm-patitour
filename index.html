@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRM Patitour AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              green: {
+                50: '#f4f9f2', 100: '#e2efe0', 200: '#c5dfc1', 300: '#9cc695',
+                400: '#75a869', 500: '#528a44', 600: '#325920', 700: '#29481a',
+                800: '#233b18', 900: '#1d3115', 950: '#0e1a0a',
+              },
+              patiorange: {
+                50: '#fef6ea', 100: '#fdeacb', 200: '#fbd69c', 300: '#f8bd65',
+                400: '#f49d36', 500: '#f08223', 600: '#d46618', 700: '#af4b16',
+                800: '#8e3c19', 900: '#733318', 950: '#3e180a',
+              },
+              patiyellow: {
+                50: '#fffdf0', 100: '#fffac2', 200: '#fff085', 300: '#ffe046',
+                400: '#fed401', 500: '#e6be00', 600: '#b88d00', 700: '#936604',
+                800: '#79500b', 900: '#674211', 950: '#3d2305',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #f3f4f6;
+        margin: 0;
+      }
+      #root:empty {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        background: #171717;
+      }
+      #root:empty::after {
+        content: "Iniciando CRM Patitour...";
+        color: #528a44;
+        font-weight: bold;
+        font-size: 14px;
+        letter-spacing: 0.05em;
+      }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.0.0",
+    "react-dom": "https://esm.sh/react-dom@19.0.0",
+    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "react/jsx-runtime": "https://esm.sh/react@19.0.0/jsx-runtime",
+    "@google/genai": "https://esm.sh/@google/genai@1.31.0",
+    "lucide-react": "https://esm.sh/lucide-react@0.463.0",
+    "recharts": "https://esm.sh/recharts@2.13.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "vite": "https://esm.sh/vite@^7.3.1",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.3"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+{
+  "name": "https://crm-patitour.vercel.app/",
+  "description": "A sophisticated CRM tailored for tourism agents, featuring AI-powered sentiment analysis, automated task generation, and sales pitch assistance using Gemini 3 Flash.",
+  "requestFramePermissions": []
+}
